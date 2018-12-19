@@ -1,6 +1,5 @@
 # I'm IN
 
-Authors: Prash Moishe and Clare
 ## Project Description
 
 Problem statement:
